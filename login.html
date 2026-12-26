@@ -145,7 +145,7 @@
         }
 
         // Verificar si el rol posee clave asignada
-        if (!data.clave) {
+        if (!data.contrasena) {
           throw new Error('Este rol no tiene acceso por clave habilitado o es un perfil operativo/estudiante.');
         }
 
