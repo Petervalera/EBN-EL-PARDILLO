@@ -177,7 +177,7 @@
   </main>
 
   <script>
-    const SUPABASE_URL = "https://kikslsumraitoujacew.supabase.co";
+    const SUPABASE_URL = "https://kikslsumraitoujeacew.supabase.co";
     const SUPABASE_KEY = "sb_publishable_8S5EQ4CJ1MdREtO-bzt6Xg_ebyfAoT7";
     const _supabase = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
 
@@ -441,12 +441,12 @@
       const doc = new jsPDF();
 
       const img = new Image();
-      img.src = 'dme.jpg';
+      img.src = 'logo_ebn_el_pardillo.jpg';  
       
       img.onload = function() {
         doc.addImage(img, 'JPEG', 14, 8, 16, 16);
         doc.setFontSize(16);
-        doc.text("U.E.N EL PARDILLO", 34, 16);
+        doc.text("E.B.N EL PARDILLO", 34, 16);
         doc.setFontSize(10);
         doc.text(`Boletín de Notas (Literales A-E) - ${grad} ${sec} | Asignatura: ${mat}`, 34, 22);
         doc.text(`Docente: ${prof} | ${lapso}`, 34, 28);
