@@ -263,12 +263,13 @@
   </main>
 
   <script>
-    const SUPABASE_URL = "https://kikslsumraitoujacew.supabase.co";
-const SUPABASE_KEY = "sb_publishable_8S5EQ4CJ1MdREtO-bzt6Xg_ebyfAoT7";
-    
+        const SUPABASE_URL = "https://kikslsumraitoujeacew.supabase.co";
+    const SUPABASE_ANON_KEY = "sb_publishable_8S5EQ4CJ1MdREtO-bzt6Xg_ebyfAoT7";
+
     let supabaseClient = null;
     try {
       supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
     } catch(err) {
       console.error("Error iniciando Supabase:", err);
     }
