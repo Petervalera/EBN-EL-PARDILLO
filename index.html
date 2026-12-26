@@ -66,7 +66,7 @@
 <body class="text-gray-100 min-h-screen flex flex-col justify-between p-4 relative overflow-hidden select-none">
 
   <!-- 1. LOGO EN MARCA DE AGUA CORPORATIVA -->
-  <img id="watermarkImg" src="logo_ce_guaicaipuro.png" alt="Insignia Institucional" class="bg-watermark" onerror="this.style.display='none'">
+  <img id="watermarkImg" src="logo_ebn_el_pardillo.jpg" alt="Insignia Institucional" class="bg-watermark" onerror="this.style.display='none'">
 
   <!-- CONTENEDOR PRINCIPAL CON ANIMACIÓN -->
   <div class="max-w-md w-full mx-auto my-auto z-10 space-y-6 corporate-entrance">
@@ -75,7 +75,8 @@
     <header class="text-center space-y-3">
       <div class="w-24 h-24 bg-slate-800/90 rounded-3xl border border-slate-700/80 flex items-center justify-center mx-auto shadow-2xl p-3 relative group">
         <div class="absolute -inset-0.5 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-3xl blur opacity-30 group-hover:opacity-100 transition duration-1000"></div>
-        <img id="logoHeader" src="logo_ce_guaicaipuro.png" alt="Logo Colegio" class="w-full h-full object-contain relative z-10" onerror="this.src='https://cdn-icons-png.flaticon.com/512/167/167707.png'">
+        <img id="logoHeader" src="logo_ebn_el_pardillo.jpg" alt="Logo Colegio" class="w-full h-full object-contain relative z-10" onerror="this.src='https://cdn-icons-png.flaticon.com/512/167/167707.png'"
+
       </div>
       
       <div>
@@ -141,9 +142,9 @@
 
   <!-- LÓGICA CONEXIÓN Y PERSISTENCIA -->
   <script>
-    const SUPABASE_URL = "https://kikslsumraitoujacew.supabase.co";
-const SUPABASE_KEY = "sb_publishable_8S5EQ4CJ1MdREtO-bzt6Xg_ebyfAoT7";
-    const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+    const SUPABASE_URL = "https://kikslsumraitoujeacew.supabase.co";
+  const SUPABASE_ANON_KEY = "sb_publishable_8S5EQ4CJ1MdREtO-bzt6Xg_ebyfAoT7";
+  const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
     // VERIFICACIÓN AUTOMÁTICA DE SESIÓN PREVIA Y CARGA DE INSTITUCIÓN
     window.onload = function() {
@@ -193,11 +194,12 @@ const SUPABASE_KEY = "sb_publishable_8S5EQ4CJ1MdREtO-bzt6Xg_ebyfAoT7";
           throw new Error('La cédula ingresada no se encuentra registrada.');
         }
 
-        if (!data.clave) {
-          throw new Error('Su perfil no tiene una contraseña asignada para acceso al sistema.');
-        }
+              if (!data.contrasena) {
+        throw new Error('Su perfil no tiene una contraseña asignada para acceso al sistema.');
+      }
 
-        if (data.clave !== passwordInput) {
+      if (data.contrasena !== passwordInput) {
+
           throw new Error('Contraseña incorrecta.');
         }
 
