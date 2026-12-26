@@ -100,7 +100,7 @@
   <!-- LÓGICA CONEXIÓN CON SUPABASE -->
   <script>
     const SUPABASE_URL = 'https://kikslsumraitoujeacew.supabase.co';
-    const SUPABASE_ANON_KEY = 'PEGA_AQUI_TU_CLAVE_ANON_DE_EBN_EL_PARDILLO';
+    const SUPABASE_ANON_KEY = 'sb_publishable_8S5EQ4CJ1MdREtO-bzt6Xg_ebyfAoT7';
     const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
     // CARGAR CONFIGURACIÓN INSTITUCIONAL PERSONALIZADA SI EXISTE
@@ -149,7 +149,7 @@
           throw new Error('Este rol no tiene acceso por clave habilitado o es un perfil operativo/estudiante.');
         }
 
-        // Validar contraseña exacta contra la columna "clave"
+        // Validar contraseña exacta contra la columna "contrasena"
         if (data.contrasena !== passwordInput) {
           throw new Error('La contraseña ingresada es incorrecta.');
         }
